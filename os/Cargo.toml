@@ -1,0 +1,12 @@
+[package]
+name = "os"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bit-vec = { version = "0.8.0", default-features = false }
+elf = { version = "0.8.0", default-features = false }
+log = "0.4"
+spin = "0.10.0"
+riscv = "0.13"
+bitflags = "2.9.3"

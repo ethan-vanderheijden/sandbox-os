@@ -1,0 +1,9 @@
+[package]
+name = "bootloader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+buddy_system_allocator = "0.11.0"
+os = { path = "../os" }
+riscv = "0.13"
